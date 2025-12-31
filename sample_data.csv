@@ -1,0 +1,5 @@
+name,age,email
+Alice,30,alice@example.com
+Bob,25,bob@example.com
+Charlie,not_a_number,charlie@example.com
+Dana,40,dana@example.com
